@@ -1,7 +1,12 @@
 # QImgViewer
 
-Windows 11向けの、シンプルなダークテーマの画像ビューワーです。
-エクスプローラーの並び順のまま、画像をめくれます。
+Windows11向けのシンプルな画像ビューワーです。
+エクスプローラーの並び順のまま画像をめくれます。
+
+## ダウンロード
+
+**[QImgViewer v1.0.0 をダウンロード（Windows x64）](https://github.com/ALLAN-mfQ/QImgViewer/releases/download/v1.0.0/QImgViewer-1.0-win-x64.zip)**
+
 
 ## 主な機能
 
@@ -24,6 +29,8 @@ WebP、HEIC、AVIFは、Windowsのコーデック拡張が必要な場合があ�
 
 - Windows 11 (x64)
 - .NET のインストールは不要（ランタイム同梱）
+<img width="1280" height="720" alt="collage" src="https://github.com/user-attachments/assets/909d1353-29c9-4898-8238-c354fff316b7" />
+<img width="720" height="899" alt="collage2" src="https://github.com/user-attachments/assets/1392d11f-fe1c-4ef3-aae3-2790fb1ed642" />
 
 ## 使い方
 
